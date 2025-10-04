@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wantex</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#E65C00",
+            "background-light": "#FFFFFF",
+            "background-dark": "#000000",
+            "card-light": "#F3F4F6",
+            "card-dark": "#111111",
+            "text-light": "#111827",
+            "text-dark": "#FFFFFF",
+            "text-secondary-light": "#6B7280",
+            "text-secondary-dark": "#9CA3AF"
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="max-w-7xl mx-auto p-4 md:p-8">
+<header class="bg-background-dark text-text-dark py-6 px-8 rounded-lg">
+<div class="flex justify-between items-center">
+<h1 class="text-2xl font-bold">Wantex.</h1>
+<nav class="hidden md:flex items-center space-x-6">
+<a class="text-sm font-medium" href="#">ABOUT</a>
+<a class="text-sm font-medium" href="#">SERVICE+</a>
+<a class="text-sm font-medium" href="#">PROJECTS+</a>
+<a class="text-sm font-medium" href="#">CONTACT+</a>
+</nav>
+<button class="hidden md:block bg-text-dark text-background-dark px-4 py-2 rounded-md text-sm font-medium">Work with Us</button>
+<button class="md:hidden">
+<span class="material-icons">menu</span>
+</button>
+</div>
+<div class="mt-20 text-center relative">
+<img alt="Abstract sphere of dots" class="absolute inset-0 w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp7TH6bLnZXS7TbO62c0Ur3EnRlNkSi3jTAdVsEqtRbCg2vRYqM_jIgSAHwgvvkOxO58jjPHejU-avUIN4i5gr0DRzgDNCGWtWjJqLj9XTiF2S8dqcGN25J8-JFmT3XiMb_i4zv-UuXGq3jYtOB1qXTuMOaxN5sHYXXN2FT4XgEU61F_mpTFBkjSA2SLN5dmbrqR6aklW9er6ANu4l9cJ3bwHgXCUlr0IKU3fLot-MpVNkX7SFv7izNf9VD0zSGS94kPiqn_g6fc4"/>
+<div class="relative z-10">
+<p class="text-sm text-text-secondary-dark">W/04</p>
+<h2 class="text-4xl md:text-5xl font-bold mt-4 max-w-3xl mx-auto">Turning today's ambitions into tomorrow's realities through innovation, vision, and technology.</h2>
+<div class="mt-8 flex justify-center space-x-4">
+<button class="bg-text-dark text-background-dark px-6 py-3 rounded-md text-sm font-medium">Book a call</button>
+<button class="bg-primary text-text-dark px-6 py-3 rounded-md text-sm font-medium">Explore What's Next</button>
+</div>
+</div>
+</div>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+<div class="bg-card-dark text-text-dark p-8 rounded-lg">
+<h3 class="text-2xl font-bold">Our Services</h3>
+<p class="text-sm text-text-secondary-dark mt-2">We combine research, strategy, design, and technology to help organizations build what's next and stay ahead of the changing world.</p>
+<div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="border border-gray-700 p-4 rounded-lg">
+<div class="flex justify-between items-center">
+<h4 class="font-semibold">Innovation Strategy</h4>
+<span class="material-icons text-primary">arrow_forward</span>
+</div>
+<p class="text-xs text-text-secondary-dark mt-2">We work with you to understand your customers, your business, and your vision to define a clear path forward.</p>
+</div>
+<div class="border border-gray-700 p-4 rounded-lg">
+<h4 class="font-semibold">Technology Solutions</h4>
+<p class="text-xs text-text-secondary-dark mt-2">We use cutting-edge technology to build scalable, secure, and user-friendly digital products and services.</p>
+</div>
+<div class="border border-gray-700 p-4 rounded-lg">
+<h4 class="font-semibold">Digital Experience</h4>
+<p class="text-xs text-text-secondary-dark mt-2">We create engaging digital experiences that are intuitive, beautiful, and accessible to everyone.</p>
+</div>
+<div class="border border-gray-700 p-4 rounded-lg">
+<h4 class="font-semibold">Transformation Labs</h4>
+<p class="text-xs text-text-secondary-dark mt-2">We partner with you to rapidly prototype, test, and launch new products and services.</p>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-8 rounded-lg">
+<h3 class="text-lg font-semibold">PROJECTS</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-2">We partner with forward-thinking organizations to design, build, and launch digital products and services that a lot of users could use.</p>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+<div>
+<img alt="Project 1: Strgr (Ai Powered Infrastructure)" class="rounded-lg aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqQFTZ8yDM57sjTC9WcjMHJoLun6FrVza5XWKY_3MB6QH7opOCJLVMxPd1rNY2cL5pBdFD_M-929UoU0dUHSDRvaBH5eVYbI-paNteth3V6E-psieaXqcj5zLgiLOC4I_FoDpWRLPPaOyzKIEsyzrUj9BOxW3X-3hiSgPaX6PHVd-WWsUmB6UPXicC-j9Hr2zVr2Z-_lW8CMdun-pKS9M7dl_vyLZt4Z1wg20Oj4vh6au1eN04N3gtmLMZSCv_Gm2AaYswweu4Y7M"/>
+<p class="text-xs mt-2">Strgr (Ai Powered Infrastructure)</p>
+</div>
+<div>
+<img alt="Project 2: Non-Fungible (Digital Collectibles)" class="rounded-lg aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8sIi2xiXudcpHnEog2E-a9CIbmZ66A-tq9Pb3kRIlLOVjAMNd06Wx683MRpN-qF-n5wm-_HAtij0jGyoldRHWPGUEDWBOfsAFOifyyU_xYIaB5xhKd39i2-JA6XSS8V0gopvU86MI5kV1mSFmw34-h2ElZ65symbCOz8b2gLASioF7ECqvOirSEiFuOPZ95QkzkXIngA6rkkQKUhHAidAqoWltrca_ljRKQCn1YM0_D88BRF4Jo0BpRmMaFQZUIjKkRCJXplqtH4"/>
+<p class="text-xs mt-2">Non-Fungible (Digital Collectibles)</p>
+</div>
+<div>
+<img alt="Project 3: Helix (Smart Ecosystem Design)" class="rounded-lg aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwUFGD5-Ex-mKMxCv34ooyDmOgwOq59_uf_zvPFDMVcRU0hiu7GLoh7jvlrEwdWtJAD6k8tAOO7GMq-lx-bVXZ7qbUCvMvRbqEarbHgc6DWpOquxTgA3t-965TZT0tnmYHd6g57tQnoVhmVpm61QLoni-kF-f0GG-eux41MQlkNgH1UI4ePqs-cD6WsvmhxQJ3-_tf29Ua4GMHfR2rkZfMrTJXHvKoOcnJiLZ7QgWnl-N2e7EgGO38_ZpvTkvlJcqx4bmpCwgAgqU"/>
+<p class="text-xs mt-2">Helix (Smart Ecosystem Design)</p>
+</div>
+<div>
+<img alt="Project 4: Amber (Cloud Transformation)" class="rounded-lg aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoClU8bGgHKJZ8AydFrKSqdQ-PV_jLr-vi0YAcBCnG6xljE12cqMdkp5Pj0PiJZtEOkX5NLRID8whziXc1yqRsCmjZO0fwYE7H-jmjdXT7T0B3MOmQn914nXrFhs8LzGUAbHxcKulR9tLEmm_SKRL-53Subs58u64dqFrG6pstlXG1aL-S1e8FyIM4do4f8nAzItMVdGzSuuTMuUWQFl76mNHQ32cv-L60hAdKHWlqZzG79F0BmQEQ3wkQFYKaHt2LhRVGKKPv4r0"/>
+<p class="text-xs mt-2">Amber (Cloud Transformation)</p>
+</div>
+<div>
+<img alt="Project 5: Jurist (Web3 for Security)" class="rounded-lg aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJSa1nA8EQDpHduKTBDEwPN7zJBsKwPwzyRbc0oo7ek-tTlJibxzNFmdUWzpNMAJxwQMnREqcqIYcTinuuM87gk63RUz6u2Q0mNzeiZbGSDoGSrgQI2D__diUzgjZI_3Qc5GIR-w6cvmsOZ1t7lkmucJ85EBuqnJuPq6h_alBg9t09khytzhpxd4och4FDO9UKzjLLLwb_9RaVrnNGnDr6E5H7zbLEURWboENQ0h0i7laaNVbkmKvQF4GLMxK5AaKdROQsTfNQE1c"/>
+<p class="text-xs mt-2">Jurist (Web3 for Security)</p>
+</div>
+<div>
+<div class="bg-primary text-text-dark flex items-center justify-center rounded-lg aspect-square">
+<span class="material-icons">arrow_forward</span>
+</div>
+<p class="text-xs mt-2 text-primary">View All Projects</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+<div class="bg-card-light dark:bg-card-dark p-8 rounded-lg">
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">ABOUT WANTEX</p>
+<h3 class="text-3xl font-bold mt-4">Beyond Services. A Partnership for the Future.</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-6">
+<div>
+<p class="text-sm">We don't just provide services. We co-create tomorrow's opportunities with deep research, and technology.</p>
+</div>
+<div>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">At W/DA, we believe innovation is more than a buzzword it's a state of mind.</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-4">Our mission is to transform today's ambitions into tomorrow's realities. We do this by applying a potent blend of deep strategic insight, cutting-edge technology, and human creativity.</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-4">We move beyond traditional services to deliver clarity, scalability, and impact, helping organizations not only adapt to the future, but shape it.</p>
+</div>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-8 rounded-lg flex flex-col justify-between">
+<div>
+<h3 class="text-2xl font-bold">Powering What's Next. At a Glance</h3>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-2">We provide a unique combination of strategic insight, cutting-edge technology, and human-centered design.</p>
+<div class="mt-4 space-y-2 text-sm">
+<p><span class="font-bold">Innovation, Delivered.</span></p>
+<div class="flex items-center text-xs text-text-secondary-light dark:text-text-secondary-dark"><span class="material-icons text-primary mr-2">check_circle</span> Next-Gen Technology Solutions</div>
+<div class="flex items-center text-xs text-text-secondary-light dark:text-text-secondary-dark"><span class="material-icons text-primary mr-2">check_circle</span> Digital Ecosystem Design</div>
+<div class="flex items-center text-xs text-text-secondary-light dark:text-text-secondary-dark"><span class="material-icons text-primary mr-2">check_circle</span> Innovation Labs &amp; R&amp;D</div>
+</div>
+</div>
+<div class="mt-8 flex justify-between items-end">
+<img alt="Wantex logo stylized" class="h-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyEDi3lXgfHcDL4k_Gm7t4EecFFzhE2vlC90DEXp4WLpXhmIGESAFECK0ix8YwnQoiWSDkdgjqkRnpeBveFhZsN1hFjNvkiHKkZKXIWJgXVbCc13bC6BD-wUtjjCsd_-dpz8P6FukcYA6WAL3EswATp3ufommH-oUZWoM0Qkv47vPfdEcrR-MdCSijnGpz2XGE8cKBheHeYMuqh3_YK67lNZHZU3nbft4L0MdLevO7LEyQ7IoLaf6EpPz3mAhspp6lS3nUmRGsV78"/>
+<img alt="Abstract hand interaction" class="w-1/2 rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB41-AzaBrJxVrlNP1it5F6SMLhZo1j7Wcsye5UGC6Rsb4HF8t7d4ckoPaU0NB-0jGv8Z8tFVONwjoGdbubFEcA-2Yxh8E5uRysG6bvjwA_CqdggjtHQyQeSkNpfi6TMRI3dXEo4BhlP50tR7E1hkFACYFQJs-CnvOtg9WePu5O1_8ve5-xpvdM7e9Hp0bB3YqLnmYdsUGMPnIOmtIZ-mag7h8R9HjG7ok4aDys-EWYtB3KvmHKbdXsyL7WBDT79f5-hTpVHdJAJVg"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+<div class="bg-card-dark text-text-dark p-8 rounded-lg flex flex-col items-center text-center">
+<img alt="Abstract swirling light pattern" class="w-full h-40 object-cover rounded-lg mb-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd0ijeyFvLoAxD7_iLeXBvWf_3TCeo3fvEQn2Ij46WXX0NVTJicDYFQ2RyLEfY-KSbre9ztAfd0GcPcz5YCzuis9Iy7k4rYc2sXmHPmsXHS0ibvZFvy8pt0TU70JAEV2eHozaCHityP6OUAQ1PQVntKbjs__9fyYdYp8aRALWcwbdVizq_Xesjr4--53AqVvh7Qy-QB71v2hh_62KMQ41rd0VRQX0KBXA6KfQLlB-q2lTAeoU0mz-ezdO3-AYcOKV5H9QQeGRm3Ec"/>
+<p class="text-sm text-text-secondary-dark">Tomorrow doesn't wait. Neither do we.</p>
+<button class="mt-4 bg-primary text-text-dark p-2 rounded-full">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+<div class="bg-card-dark text-text-dark p-8 rounded-lg flex flex-col justify-between items-center text-center">
+<p class="text-sm">V01</p>
+<img alt="Abstract wireframe logo" class="my-4 h-24" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeTvHmANnn03y0gkh55R0cqXBbJEXXRc_IgYOjlVl4NY0NlK3p5hzEqKWPc95Lq4zL8oKtUR7LAaCU_RtF1yOI12bD79DiPtoBX339UEj4tmEpQEkzVnZMfcGrVnDGCarrshWx2g05G6CP1gU97dj6kBWB6bmqLFxV76Ffwg9teJG5iviwOLVPht05YqmupAZ2Cwk7y9tVMtCNqJpT5Zk3w71Fobj0pGu1ltUUPI7Df3G5OaKyjrWRFrQqquNkP_fOkuPIJDSPVDI"/>
+<p class="text-2xl font-bold">START</p>
+</div>
+</div>
+<div class="bg-card-dark text-text-dark p-8 rounded-lg mt-8 text-center">
+<p class="text-sm text-text-secondary-dark">W/04</p>
+<h3 class="text-2xl font-bold mt-2">Beyond Services</h3>
+<p class="text-2xl font-bold">A Partnership for the Future</p>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-8 rounded-lg mt-8">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-bold text-text-light dark:text-text-dark">Trusted by Industry Leaders</h3>
+<div class="flex space-x-2">
+<button class="bg-gray-200 dark:bg-gray-700 p-2 rounded-full text-text-light dark:text-text-dark">
+<span class="material-icons">arrow_back</span>
+</button>
+<button class="bg-gray-200 dark:bg-gray-700 p-2 rounded-full text-text-light dark:text-text-dark">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">"Wantex has been an indispensable partner in our digital transformation journey. Their innovative strategies and flawless execution have propelled our business forward. They're not just a vendor; they're an extension of our team."</p>
+<div class="flex items-center mt-4">
+<img alt="Sarah Johnson, CEO of InnovateCorp" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALHVXPSPtjZcJkkOdY_3-Hf2GJzJNlh6tDD5KevTb1UU5IhNlm5RJEpCFOmFNY3bR1w9eMzJndi602N_TMP6YiA71xj1-K8iCkAskJRBOunXed3NPXm5-NsvaX7yv5b5Fax0iYK-xwCn0orlnlrhK4k0wbDixFgmkD-c1Xht7uWcadLwT5M1QE7kCxMiv2Wwv5MOSk5YyEKEnHlTdVeES-pG1sVpranGqR3pKU_emuCzIs_qMtaxbj6sNt3zEIuzAugECrnMsjxkA"/>
+<div class="ml-4">
+<p class="font-semibold text-text-light dark:text-text-dark">Sarah Johnson</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">CEO, InnovateCorp</p>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-lg">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm">"The team at Wantex consistently delivers exceptional results. Their deep understanding of technology and user experience has been critical to the success of our new platform. We couldn't be happier with the collaboration."</p>
+<div class="flex items-center mt-4">
+<img alt="Michael Chen, CTO of QuantumLeap" class="w-12 h-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQWCs2BPrq4wE4LBLRpE5Q5aeTLE6wHwueWld9ciq5c5qebduSSohEfU-CfH8oilhdgsI9-J4WIaa163IRr_sZVWFjQrY6rN7CgLkYCE5gTF8qFeCZ0zaVk5SyZys9Y02zG9b1mOGK6_yWNoQSTuUNoT_pCf1kXcYHRUBzH84wWqzk5T9PernV20iAXsqLpP_RVwVib2Gw1w0nzAw7m93XTYLKMPAs_kYpZERcCkFrwSCfAukY8x8k0mSBtUsv6mWCAIT6JEtRV18"/>
+<div class="ml-4">
+<p class="font-semibold text-text-light dark:text-text-dark">Michael Chen</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">CTO, QuantumLeap</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="bg-card-dark text-text-dark mt-8 p-8 rounded-lg">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="text-center md:text-left mb-6 md:mb-0">
+<h1 class="text-4xl font-bold">Wantex.</h1>
+<p class="text-xs text-text-secondary-dark mt-2">All Rights are Reserved. @2025</p>
+</div>
+<div class="flex space-x-16 text-center md:text-left mb-6 md:mb-0">
+<div>
+<h4 class="font-semibold text-sm">Pages</h4>
+<ul class="text-sm text-text-secondary-dark mt-2 space-y-1">
+<li><a href="#">Home</a></li>
+<li><a href="#">Service</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-sm">Follow Us</h4>
+<ul class="text-sm text-text-secondary-dark mt-2 space-y-1">
+<li><a href="#">Dribbble</a></li>
+<li><a href="#">Instagram</a></li>
+</ul>
+</div>
+</div>
+<button class="bg-primary text-text-dark px-6 py-3 rounded-md text-sm font-medium">Let's Shape the Future Together</button>
+</div>
+</footer>
+</div>
+
+</body></html>
